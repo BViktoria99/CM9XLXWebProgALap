@@ -1,0 +1,47 @@
+{
+    "CM9XLX_orarend": {
+        "ora": [
+            {
+                "targy": "Webprogramozás alapjai",
+                "idopont": 
+				{
+                    "nap": "szombat",
+                    "tol": "09:30",
+                    "ig": "13:00"
+                },
+                "helyszin": "Inf/124",
+                "oktato": "Dr. BL",
+                "szak": "PTI BSc",
+                "tipus": "Gyakorlat"
+            },
+            {
+                "targy": "Webprogramozás alapjai",
+                "idopont": 
+				{
+                    "nap": "szombat",
+                    "tol": "09:30",
+                    "ig": "13:00"
+                },
+                "helyszin": "Inf/124",
+                "oktato": "Dr. BL",
+                "szak": "PTI BSc",
+                "tipus": "Gyakorlat"
+            }
+        ],
+        
+        "cim": 
+		{
+            "iranyitoszam": 2950,
+            "varos": "Sárospatak",
+            "utca": "Eötvös 7."
+        },
+
+        "telefonszam": 
+        [
+            {
+                "tipus": "otthoni",
+                "szam": "0620xxxx"
+            }
+        ]
+    }
+}
